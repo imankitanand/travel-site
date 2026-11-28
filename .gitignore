@@ -27,3 +27,11 @@ nbproject
 .komodotools
 _notes
 dwsync.xml
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env*.local
