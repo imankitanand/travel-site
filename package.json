@@ -1,0 +1,28 @@
+{
+  "name": "travel-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds the cheapest way to fly from A to B by searching flexible dates, nearby airports and self-transfer routes at once.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^15.5.29",
+    "react": "^19.1.10",
+    "react-dom": "^19.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.7"
+  }
+}
